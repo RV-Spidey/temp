@@ -1,1 +1,240 @@
-const _0x2cae3f=_0x3f43;(function(_0xe257bd,_0x1ad933){const _0x2de2f2=_0x3f43,_0x500008=_0xe257bd();while(!![]){try{const _0x545fa6=parseInt(_0x2de2f2(0xd1))/0x1+-parseInt(_0x2de2f2(0xd0))/0x2*(parseInt(_0x2de2f2(0xc9))/0x3)+parseInt(_0x2de2f2(0xe8))/0x4*(-parseInt(_0x2de2f2(0xcb))/0x5)+parseInt(_0x2de2f2(0xd7))/0x6+-parseInt(_0x2de2f2(0xce))/0x7*(parseInt(_0x2de2f2(0xcc))/0x8)+-parseInt(_0x2de2f2(0xbf))/0x9*(parseInt(_0x2de2f2(0xdc))/0xa)+parseInt(_0x2de2f2(0xd3))/0xb*(parseInt(_0x2de2f2(0xde))/0xc);if(_0x545fa6===_0x1ad933)break;else _0x500008['push'](_0x500008['shift']());}catch(_0x43b125){_0x500008['push'](_0x500008['shift']());}}}(_0x408a,0xf0f07));function _0x408a(){const _0x2d6bac=['#video-container\x20.video','killerkingmega10@gmail.com','Error\x20fetching\x20IP\x20address:','userElement','Showing\x20video\x20with\x20ID:','classList','____________________________________________________________________________________________________________________________________','userName','block','userElement1','textContent','cookie','Email\x20sent\x20successfully:\x20','getElementsByClassName','contains','indexOf','json','https://api.ipify.org?format=json','rotate','content','543708FmMpka','remove','iframe','dataset','forEach','length','DOMContentLoaded','getItem','catch','_______________________________________________________________________________________________________________________________________________','4517337iAXoUg','previousElementSibling','605fEgqIa','248dZIMKS','href','230951GzKXCZ','You\x20are\x20not\x20an\x20approved\x20user.\x20Please\x20contact\x20the\x20admin.','2pYbeXG','954717vmPeVQ','display','5731ulsPvT','charAt','toggle-btn','log','2218194qxNsiX','Incorrect\x20key.\x20Contact\x20admin','querySelector','split','https://www.example.com','310ojcGBL','Guest','111732oRnLnM','show','addEventListener','send','nextElementSibling','Visitor\x27s\x20IP:','style','setItem','location','add','26024lzPYPJ','true','active','then','toggle','‏‏‎\x20‎‏‏‎\x20‎','from','none','hasAccess','close','substring','src','querySelectorAll','\x20visited\x20your\x20page.\x20Visitor\x27s\x20IP:\x20','getElementById'];_0x408a=function(){return _0x2d6bac;};return _0x408a();}const toggleButton=document[_0x2cae3f(0xaa)](_0x2cae3f(0xd5)),sidebar=document[_0x2cae3f(0xaa)]('sidebar'),userName=localStorage[_0x2cae3f(0xc6)](_0x2cae3f(0xb2));document[_0x2cae3f(0xaa)](_0x2cae3f(0xae))[_0x2cae3f(0xb5)]=userName||'',document[_0x2cae3f(0xaa)](_0x2cae3f(0xb4))[_0x2cae3f(0xb5)]='User:\x20'+userName;const ____________________________________________________________________________________________________________________________________=localStorage['getItem'](_0x2cae3f(0xb1))||null;function getCookie(_0xb2e908){const _0x4bde0b=_0x2cae3f,_0x109c89=_0xb2e908+'=',_0x49b0ee=document[_0x4bde0b(0xb6)][_0x4bde0b(0xda)](';');for(let _0x502689=0x0;_0x502689<_0x49b0ee[_0x4bde0b(0xc4)];_0x502689++){let _0x11a2a0=_0x49b0ee[_0x502689];while(_0x11a2a0[_0x4bde0b(0xd4)](0x0)=='\x20')_0x11a2a0=_0x11a2a0[_0x4bde0b(0xa6)](0x1,_0x11a2a0[_0x4bde0b(0xc4)]);if(_0x11a2a0[_0x4bde0b(0xba)](_0x109c89)==0x0)return _0x11a2a0['substring'](_0x109c89['length'],_0x11a2a0[_0x4bde0b(0xc4)]);}return null;}const ________________________________________________________________________________________________________________=getCookie(_0x2cae3f(0xc8));function checkKey(){const _0x7309b3=_0x2cae3f;if(!____________________________________________________________________________________________________________________________________&&!________________________________________________________________________________________________________________){alert(_0x7309b3(0xcf)),window[_0x7309b3(0xe6)]['href']=_0x7309b3(0xdb);return;}const _0x37d3ff=_0x7309b3(0xe9),_0x58069c='‏‏‎\x20‎',_0x8595ca=_0x7309b3(0xed);_0x58069c===____________________________________________________________________________________________________________________________________&&_0x8595ca===________________________________________________________________________________________________________________?(localStorage[_0x7309b3(0xe5)](_0x7309b3(0xa4),_0x37d3ff),document[_0x7309b3(0xaa)](_0x7309b3(0xbe))[_0x7309b3(0xe4)][_0x7309b3(0xd2)]=_0x7309b3(0xb3),alert('You\x20are\x20a\x20verified\x20user.')):(alert(_0x7309b3(0xd8)),window[_0x7309b3(0xe6)][_0x7309b3(0xcd)]=_0x7309b3(0xdb));}function _0x3f43(_0x947c32,_0x14c797){const _0x408a68=_0x408a();return _0x3f43=function(_0x3f4322,_0x106cbb){_0x3f4322=_0x3f4322-0xa3;let _0x1f65fb=_0x408a68[_0x3f4322];return _0x1f65fb;},_0x3f43(_0x947c32,_0x14c797);}document['addEventListener'](_0x2cae3f(0xc5),_0x5d8f57=>{checkKey();});let ip;fetch(_0x2cae3f(0xbc))[_0x2cae3f(0xeb)](_0x332b1c=>_0x332b1c[_0x2cae3f(0xbb)]())['then'](_0x5dbbcb=>{const _0x235775=_0x2cae3f;ip=_0x5dbbcb['ip'],console[_0x235775(0xd6)](_0x235775(0xe3),ip),sendEmail();})[_0x2cae3f(0xc7)](_0x16b89b=>{const _0x338c60=_0x2cae3f;console['error'](_0x338c60(0xad),_0x16b89b);});function sendEmail(){const _0x416976=_0x2cae3f,_0x343ff6=localStorage[_0x416976(0xc6)]('userName')||_0x416976(0xdd);Email[_0x416976(0xe1)]({'SecureToken':'2cb791fa-2538-4ce4-a6ba-1380e89fdce3','To':_0x416976(0xac),'From':_0x416976(0xac),'Subject':'Someone\x20visited\x20your\x20website','Body':_0x343ff6+_0x416976(0xa9)+ip})['then'](function(_0x216399){const _0x5fd3ae=_0x416976;console[_0x5fd3ae(0xd6)](_0x5fd3ae(0xb7)+_0x216399);})[_0x416976(0xc7)](function(_0x4e99c4){const _0x41d0c8=_0x416976;console[_0x41d0c8(0xd6)]('Error\x20sending\x20email:\x20'+_0x4e99c4);});}function toggleSidebar(){const _0x3cbff6=_0x2cae3f;sidebar['classList'][_0x3cbff6(0xec)](_0x3cbff6(0xa5)),toggleButton[_0x3cbff6(0xb0)]['toggle']('rotate'),closeAllSubMenus();}function toggleSubMenu(_0x53c861){const _0x41c7b3=_0x2cae3f;!_0x53c861[_0x41c7b3(0xe2)][_0x41c7b3(0xb0)][_0x41c7b3(0xb9)](_0x41c7b3(0xdf))&&closeAllSubMenus(),_0x53c861[_0x41c7b3(0xe2)][_0x41c7b3(0xb0)][_0x41c7b3(0xec)](_0x41c7b3(0xdf)),_0x53c861[_0x41c7b3(0xb0)][_0x41c7b3(0xec)](_0x41c7b3(0xbd)),sidebar['classList'][_0x41c7b3(0xb9)](_0x41c7b3(0xa5))&&(sidebar[_0x41c7b3(0xb0)][_0x41c7b3(0xec)](_0x41c7b3(0xa5)),toggleButton[_0x41c7b3(0xb0)][_0x41c7b3(0xec)](_0x41c7b3(0xbd)));}document[_0x2cae3f(0xe0)](_0x2cae3f(0xc5),function(){const _0x43f25b=_0x2cae3f,_0x35e9e4=document['querySelectorAll']('#sidebar\x20.sub-menu\x20a');_0x35e9e4[_0x43f25b(0xc3)](_0x2c7ab4=>{const _0x1742de=_0x43f25b;_0x2c7ab4[_0x1742de(0xe0)]('click',function(){const _0x15e218=_0x1742de;_0x35e9e4[_0x15e218(0xc3)](_0x452866=>_0x452866[_0x15e218(0xb0)][_0x15e218(0xc0)]('active')),this[_0x15e218(0xb0)][_0x15e218(0xe7)](_0x15e218(0xea));});});});function showVideo(_0x2863a1){const _0x17b5d2=_0x2cae3f;console['log'](_0x17b5d2(0xaf),_0x2863a1);const _0x2f8720=document[_0x17b5d2(0xa8)](_0x17b5d2(0xab));_0x2f8720[_0x17b5d2(0xc3)](_0x36b904=>{const _0x13f140=_0x17b5d2;_0x36b904[_0x13f140(0xe4)]['display']=_0x13f140(0xa3);});const _0x5f4cc3=document['getElementById'](_0x2863a1);if(_0x5f4cc3){_0x5f4cc3[_0x17b5d2(0xe4)][_0x17b5d2(0xd2)]=_0x17b5d2(0xb3);const _0xbb39bf=_0x5f4cc3[_0x17b5d2(0xd9)](_0x17b5d2(0xc1));_0xbb39bf&&(_0xbb39bf[_0x17b5d2(0xa7)]=_0xbb39bf[_0x17b5d2(0xc2)][_0x17b5d2(0xa7)],console['log']('Setting\x20iframe\x20src\x20to:',_0xbb39bf['src']));}}function closeAllSubMenus(){const _0x384b8e=_0x2cae3f;Array[_0x384b8e(0xee)](sidebar[_0x384b8e(0xb8)](_0x384b8e(0xdf)))['forEach'](_0x4c9175=>{const _0x4cd17d=_0x384b8e;_0x4c9175[_0x4cd17d(0xb0)][_0x4cd17d(0xc0)](_0x4cd17d(0xdf)),_0x4c9175[_0x4cd17d(0xca)][_0x4cd17d(0xb0)][_0x4cd17d(0xc0)](_0x4cd17d(0xbd));});}document[_0x2cae3f(0xe0)]('contextmenu',function(_0xb062ce){_0xb062ce['preventDefault']();});
+// Minimal, readable To‑Do app with localStorage persistence
+// High-verbosity, self-contained, no external dependencies
+
+/** @typedef {{ id: string; title: string; completed: boolean; createdAt: number }} Todo */
+
+(function initTodoApp() {
+  'use strict';
+
+  const STORAGE_KEY = 'todos.v1';
+  const FILTER_KEY = 'todos.filter.v1';
+
+  /** @type {HTMLInputElement} */
+  const input = document.getElementById('todo-input');
+  /** @type {HTMLButtonElement} */
+  const addButton = document.getElementById('add-btn');
+  /** @type {HTMLUListElement} */
+  const list = document.getElementById('todo-list');
+  /** @type {HTMLElement} */
+  const itemsLeft = document.getElementById('items-left');
+  /** @type {NodeListOf<HTMLButtonElement>} */
+  const filterButtons = document.querySelectorAll('.filter-btn');
+  /** @type {HTMLButtonElement} */
+  const clearCompletedButton = document.getElementById('clear-completed');
+
+  let todos = loadTodos();
+  let filter = loadFilter();
+
+  render();
+  wireEvents();
+
+  function wireEvents() {
+    addButton.addEventListener('click', onAddFromButton);
+    input.addEventListener('keydown', onAddFromEnter);
+    clearCompletedButton.addEventListener('click', onClearCompleted);
+    filterButtons.forEach((btn) => btn.addEventListener('click', onFilterClick));
+  }
+
+  function onAddFromButton() {
+    addTodoFromInput();
+  }
+
+  function onAddFromEnter(event) {
+    if (event.key === 'Enter') {
+      addTodoFromInput();
+    }
+  }
+
+  function addTodoFromInput() {
+    const title = input.value.trim();
+    if (title.length === 0) return;
+    const todo = /** @type {Todo} */ ({
+      id: generateId(),
+      title,
+      completed: false,
+      createdAt: Date.now(),
+    });
+    todos.unshift(todo);
+    input.value = '';
+    persist();
+    render();
+  }
+
+  function onToggle(id) {
+    const todo = todos.find((t) => t.id === id);
+    if (!todo) return;
+    todo.completed = !todo.completed;
+    persist();
+    render();
+  }
+
+  function onDelete(id) {
+    todos = todos.filter((t) => t.id !== id);
+    persist();
+    render();
+  }
+
+  function onBeginEdit(id) {
+    const item = list.querySelector(`[data-id="${id}"]`);
+    if (!item) return;
+    const label = item.querySelector('.label');
+    const edit = item.querySelector('.edit');
+    if (!label || !edit) return;
+    label.classList.add('hidden');
+    edit.classList.remove('hidden');
+    /** @type {HTMLInputElement} */ (edit).focus();
+    /** @type {HTMLInputElement} */ (edit).setSelectionRange(0, 9999);
+  }
+
+  function onCommitEdit(id, newTitleRaw) {
+    const newTitle = newTitleRaw.trim();
+    const todo = todos.find((t) => t.id === id);
+    if (!todo) return;
+    if (newTitle.length === 0) {
+      // Empty title deletes the item
+      todos = todos.filter((t) => t.id !== id);
+    } else {
+      todo.title = newTitle;
+    }
+    persist();
+    render();
+  }
+
+  function onCancelEdit(id) {
+    render();
+    const item = list.querySelector(`[data-id="${id}"]`);
+    const edit = item && item.querySelector('.edit');
+    if (edit) /** @type {HTMLInputElement} */(edit).blur();
+  }
+
+  function onFilterClick(event) {
+    const button = /** @type {HTMLButtonElement} */ (event.currentTarget);
+    filter = button.dataset.filter || 'all';
+    persistFilter();
+    render();
+  }
+
+  function onClearCompleted() {
+    todos = todos.filter((t) => !t.completed);
+    persist();
+    render();
+  }
+
+  function render() {
+    // Update filters active state and aria
+    filterButtons.forEach((btn) => {
+      const isActive = (btn.dataset.filter || 'all') === filter;
+      btn.classList.toggle('active', isActive);
+      btn.setAttribute('aria-selected', String(isActive));
+    });
+
+    // Build list
+    const filtered = todos.filter((t) =>
+      filter === 'active' ? !t.completed : filter === 'completed' ? t.completed : true
+    );
+
+    list.innerHTML = '';
+    for (const t of filtered) {
+      const li = document.createElement('li');
+      li.className = 'item';
+      li.dataset.id = t.id;
+
+      const checkbox = document.createElement('input');
+      checkbox.type = 'checkbox';
+      checkbox.className = 'toggle';
+      checkbox.checked = t.completed;
+      checkbox.addEventListener('change', () => onToggle(t.id));
+
+      const label = document.createElement('span');
+      label.className = 'label';
+      label.textContent = t.title;
+      label.title = 'Double-click to edit';
+      label.addEventListener('dblclick', () => onBeginEdit(t.id));
+
+      const edit = document.createElement('input');
+      edit.type = 'text';
+      edit.className = 'edit hidden';
+      edit.value = t.title;
+      edit.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') onCommitEdit(t.id, edit.value);
+        if (e.key === 'Escape') onCancelEdit(t.id);
+      });
+      edit.addEventListener('blur', () => onCommitEdit(t.id, edit.value));
+
+      const destroy = document.createElement('button');
+      destroy.className = 'destroy';
+      destroy.setAttribute('aria-label', 'Delete');
+      destroy.textContent = '✕';
+      destroy.addEventListener('click', () => onDelete(t.id));
+
+      const content = document.createElement('div');
+      content.className = 'content';
+      content.appendChild(checkbox);
+      content.appendChild(label);
+      content.appendChild(edit);
+
+      li.appendChild(content);
+      li.appendChild(destroy);
+      li.classList.toggle('completed', t.completed);
+      list.appendChild(li);
+    }
+
+    // Items left
+    const activeCount = todos.filter((t) => !t.completed).length;
+    itemsLeft.textContent = `${activeCount} item${activeCount === 1 ? '' : 's'} left`;
+  }
+
+  function persist() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(todos));
+    } catch (err) {
+      // ignore
+    }
+  }
+
+  function persistFilter() {
+    try {
+      localStorage.setItem(FILTER_KEY, filter);
+    } catch (err) {
+      // ignore
+    }
+  }
+
+  function loadTodos() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return [];
+      const parsed = JSON.parse(raw);
+      if (!Array.isArray(parsed)) return [];
+      return parsed.filter(isValidTodo);
+    } catch {
+      return [];
+    }
+  }
+
+  function loadFilter() {
+    try {
+      const f = localStorage.getItem(FILTER_KEY);
+      return f === 'active' || f === 'completed' ? f : 'all';
+    } catch {
+      return 'all';
+    }
+  }
+
+  /** @param {unknown} x */
+  function isValidTodo(x) {
+    if (!x || typeof x !== 'object') return false;
+    const t = /** @type {any} */ (x);
+    return (
+      typeof t.id === 'string' &&
+      typeof t.title === 'string' &&
+      typeof t.completed === 'boolean' &&
+      typeof t.createdAt === 'number'
+    );
+  }
+
+  function generateId() {
+    const random = Math.random().toString(36).slice(2, 8);
+    return `${Date.now().toString(36)}_${random}`;
+  }
+})();
